@@ -2,7 +2,7 @@
 layout: contribution
 title: "GitLab: curl command formatting fix"
 nav_exclude: true
-order: 6
+order: 9
 org:
 - gitlab-org/gitlab
 repo:

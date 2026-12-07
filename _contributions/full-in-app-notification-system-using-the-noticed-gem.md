@@ -2,7 +2,7 @@
 layout: contribution
 title: "In-app notifications for Moneygun with the Noticed gem"
 nav_exclude: true
-order: 1
+order: 4
 org:
 - yshmarov/moneygun
 repo:

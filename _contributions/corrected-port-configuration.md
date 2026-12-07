@@ -2,7 +2,7 @@
 layout: contribution
 title: "Enable Banking: Open Banking EIDAS Broker port config fix"
 nav_exclude: true
-order: 4
+order: 7
 org:
 - enablebanking/open-banking-eidas-broker
 repo:

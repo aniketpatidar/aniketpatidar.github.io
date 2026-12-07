@@ -2,7 +2,7 @@
 layout: contribution
 title: "rails/website: documentation fixes"
 nav_exclude: true
-order: 3
+order: 6
 org:
 - rails/website
 repo:

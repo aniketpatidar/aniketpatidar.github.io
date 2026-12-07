@@ -2,7 +2,7 @@
 layout: contribution
 title: "Human Essentials (Ruby for Good): data consistency fixes"
 nav_exclude: true
-order: 2
+order: 5
 org:
 - rubyforgood/human-essentials
 repo:

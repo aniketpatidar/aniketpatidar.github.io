@@ -2,7 +2,7 @@
 layout: contribution
 title: "KlinicCon: healthcare platform contributions"
 nav_exclude: true
-order: 5
+order: 8
 org:
 - rt4914/KlinicCon-Frontend
 - rt4914/KlinicCon-Backend
