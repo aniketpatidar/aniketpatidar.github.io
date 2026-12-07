@@ -2,6 +2,7 @@
 layout: project
 title: Interview Bot
 nav_exclude: true
+order: 6
 owner: aniketpatidar
 repo: interview-bot-fastapi
 branch: main

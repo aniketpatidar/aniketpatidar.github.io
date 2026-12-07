@@ -2,6 +2,7 @@
 layout: project
 title: CodeKata
 nav_exclude: true
+order: 4
 owner: aniketpatidar
 repo: codekata
 branch: main

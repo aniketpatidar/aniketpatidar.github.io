@@ -2,6 +2,7 @@
 layout: project
 title: AI Thumbnail Generator
 nav_exclude: true
+order: 2
 owner: aniketpatidar
 repo: ai-thumbnail-generator
 branch: main

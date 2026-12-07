@@ -2,6 +2,7 @@
 layout: project
 title: Contributions
 nav_exclude: true
+order: 5
 owner: aniketpatidar
 repo: contributions
 branch: main
